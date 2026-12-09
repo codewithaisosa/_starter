@@ -1,0 +1,7 @@
+body {
+  background-color: var(--bg-clr-page);
+}
+
+.site-container {
+  min-height: 100dvh;
+}

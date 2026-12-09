@@ -1,0 +1,29 @@
+:root {
+  --ff-body: "";
+  --ff-head: "";
+
+  --fs-sm: clamp(1.28rem, 0.08vi + 1.25rem, 1.35rem);
+  --fs-base: clamp(1.6rem, 0.23vi + 1.51rem, 1.8rem);
+  --fs-md: clamp(2rem, 0.45vi + 1.82rem, 2.4rem);
+  --fs-lg: clamp(2.5rem, 0.79vi + 2.18rem, 3.2rem);
+  --fs-xl: clamp(3.13rem, 1.29vi + 2.61rem, 4.26rem);
+  --fs-2xl: clamp(3.91rem, 2.02vi + 3.1rem, 5.68rem);
+  --fs-3xl: clamp(4.88rem, 3.06vi + 3.66rem, 7.58rem);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  color: var(--text-clr-mid);
+  font-family: var(--ff-body), system-ui, sans-serif;
+  font-size: var(--fs-base, 1.5rem);
+  letter-spacing: var(--tracking-wide);
+  line-height: var(--leading-normal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: var(--line-height-tight);
+}

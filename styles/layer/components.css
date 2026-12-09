@@ -1,0 +1,15 @@
+/*----- ( Containers ) -----*/
+.container {
+  --c-default-width: var(--container-md);
+  margin-inline: auto;
+  width: min(100% - var(--container-spacing-lr), var(--container-max-width, var(--c-default-width)));
+}
+.container.container--sm {
+  --container-max-width: var(--container-sm);
+}
+.container.container--lg {
+  --container-max-width: var(--container-lg);
+}
+.container.container--xl {
+  --container-max-width: var(--container-xl);
+}

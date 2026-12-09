@@ -1,0 +1,100 @@
+:root {
+  /*----- ( Border Radius ) -----*/
+  --border-radius-xs: 0.4rem;
+  --border-radius-sm: 0.8rem;
+  --border-radius-base: 1.6rem;
+  --border-radius-md: 2.4rem;
+  --border-radius-lg: 3.2rem;
+  --border-radius-xl: 6.4rem;
+  --border-radius-full: 1000px;
+
+  /*----- ( Spacing ) -----*/
+  --spacing-sm: 0.8rem;
+  --spacing-base: 1.6rem;
+  --spacing-md: 2.4rem;
+  --spacing-lg: 3.2rem;
+  --spacing-xl: 6.4rem;
+
+  /*----- ( Containers ) -----*/
+  --container-spacing-lr: var(--spacing-lg);
+  --container-sm: 60ch;
+  --container-md: 76.8rem;
+  --container-lg: 102.4rem;
+  --container-xl: 128.0rem;
+
+  /*----- ( Letter Spacing ) -----*/
+  --letter-spacing-tight: -0.01em;
+  --letter-spacing-wide: 0.01em;
+  --letter-spacing-wider: 0.02em;
+
+  /*----- ( Line Height ) -----*/
+  --line-height-tight: 1.1;
+  --line-height-wide: 1.5;
+  --line-height-wider: 1.7;
+
+  /*----- ( Z-index ) -----*/
+  --z-index-below: -1;
+  --z-index-base: 0;
+  --z-index-raised: 10;
+  --z-index-dropdown: 100;
+  --z-index-sticky: 200;
+  --z-index-overlay: 300;
+  --z-index-modal: 400;
+  --z-index-toast: 500;
+  --z-index-tooltip: 600;
+}
+
+/*----- ( Dark Mode ) -----*/
+[data-theme-mode="dark"] {
+  --grey-base: oklch(0.00000 0.00000 0.00000);
+  --grey-50:  oklch(0.14479 0.00000 89.87556);
+  --grey-100: oklch(0.17764 0.00000 89.87556);
+  --grey-150: oklch(0.20463 0.00000 89.87556);
+  --grey-200: oklch(0.26862 0.00000 89.87556);
+  --grey-300: oklch(0.33680 0.00000 89.87556);
+  --grey-400: oklch(0.43860 0.00000 89.87556);
+  --grey-500: oklch(0.63343 0.00000 89.87556);
+  --grey-600: oklch(0.71547 0.00000 89.87556);
+  --grey-700: oklch(0.86994 0.00000 89.87556);
+  --grey-800: oklch(0.92191 0.00000 89.87556);
+  --grey-900: oklch(0.97015 0.00000 89.87556);
+  --grey-950: oklch(0.98510 0.00000 89.87556);
+
+  --bg-clr-page: #111;
+  --fg-clr-1: var(--grey-150);
+
+  --text-clr-high: var(--grey-900);
+  --text-clr-low: var(--grey-500);
+  --text-clr-mid: var(--grey-700);
+
+  --border-clr-high: var(--grey-200);
+  --border-clr-low: var(--grey-100);
+  --border-clr-mid: var(--grey-150);
+}
+
+/*----- ( Light Mode ) -----*/
+[data-theme-mode="light"] {
+  --grey-base: oklch(1.00000 0.00000 89.87556);
+  --grey-50: oklch(0.98510 0.00000 89.87556);
+  --grey-100: oklch(0.97015 0.00000 89.87556);
+  --grey-200: oklch(0.92191 0.00000 89.87556);
+  --grey-300: oklch(0.86994 0.00000 89.87556);
+  --grey-400: oklch(0.71547 0.00000 89.87556);
+  --grey-500: oklch(0.55553 0.00000 89.87556);
+  --grey-600: oklch(0.43860 0.00000 89.87556);
+  --grey-700: oklch(0.37149 0.00000 89.87556);
+  --grey-800: oklch(0.26862 0.00000 89.87556);
+  --grey-900: oklch(0.20463 0.00000 89.87556);
+  --grey-950: oklch(0.17764 0.00000 89.87556);
+
+  --bg-clr-canvas: var(--grey-100);
+  --fg-clr-1: var(--grey-base);
+
+  --text-clr-high: var(--grey-800);
+  --text-clr-low: var(--grey-600);
+  --text-clr-mid: var(--grey-700);
+
+  --border-clr-high: var(--grey-300);
+  --border-clr-low: var(--grey-100);
+  --border-clr-mid: var(--grey-200);
+}
